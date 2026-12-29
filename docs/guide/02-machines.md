@@ -1,14 +1,15 @@
 # 2. The machines
 
-ApplEm emulates four Apple II models. Each one is a different machine, with
+ApplEm emulates five Apple II models. Each one is a different machine, with
 its own processor, memory, slots and quirks, and software written for one may
 not run on another, just as on the real hardware.
 
 | Machine | Year | Processor | What it is |
 | --- | --- | --- | --- |
 | **Apple II Plus** | 1979 | 6502 | The classic Apple II with Applesoft BASIC in ROM. 48K of RAM, plus a 16K language card in slot 0 to make 64K. Capital letters only, no Open Apple or Closed Apple keys, no 80 columns |
-| **Apple IIe Enhanced** | 1983 | 65C02 | The most widely used model. 128K of RAM with 80 columns and double hi-res. Seven expansion slots. **ApplEm starts with this one** |
+| **Apple IIe** | 1983 | 6502 | The //e as first sold, before Apple's 1985 enhancement. The same 128K, 80 columns, double hi-res and slots as the enhanced model, but with the older processor and ROMs, and no MouseText characters. It starts with `Apple ][`. Use it to check that software runs on an unenhanced //e |
 | **Apple IIc** | 1984 | 65C02 | A //e folded into a portable case. The same 128K, but no expansion slots: its disk drive, serial ports and mouse port are built in |
+| **Apple IIe Enhanced** | 1985 | 65C02 | The most widely used model. 128K of RAM with 80 columns and double hi-res. Seven expansion slots. **ApplEm starts with this one** |
 | **Apple IIgs** | 1986 | 65C816 | A 16-bit machine that also runs almost all //e software. Super Hi-Res graphics, the Ensoniq sound chip, 3.5" drives, a built-in SmartPort and mouse |
 
 ## Choosing a machine
@@ -92,7 +93,7 @@ in memory is lost.
 
 A //e sold in Britain had a character ROM with a pound sign (£) in place of
 the hash (#). **Machine › Keyboard › UK Character Set** switches the //e to
-that set. Only the //e offers it.
+that set. Only the two //e models offer it.
 
 **For the experienced:** On the II Plus, text on the screen shows green and
 violet fringes in every mode, because a II Plus never switches off its colour

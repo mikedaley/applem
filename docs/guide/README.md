@@ -1,8 +1,8 @@
 # The ApplEm User Guide
 
-ApplEm is an Apple II emulator for macOS. It runs four machines, the Apple II
-Plus, the Apple IIe Enhanced, the Apple IIc and the Apple IIgs, closely
-enough that software written for the real hardware runs unchanged, copy
+ApplEm is an Apple II emulator for macOS. It runs five machines, the Apple II
+Plus, the Apple IIe, the Apple IIe Enhanced, the Apple IIc and the Apple
+IIgs, closely enough that software written for the real hardware runs unchanged, copy
 protection and timing tricks included. Alongside the machines it has a set of
 tools for people who write software for them: a debugger, a memory viewer, a
 console that speaks the Monitor's language, a profiler, an Applesoft BASIC

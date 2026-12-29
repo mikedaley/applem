@@ -51,7 +51,7 @@ The main window has three parts:
   | **Power** | Switches the machine on or off. It is green while on |
   | **Reset** | Presses Control-Reset |
   | **Reboot** | Restarts the machine from cold |
-  | **Machine** pop-up | Chooses another of the four machines |
+  | **Machine** pop-up | Chooses another of the five machines |
   | **Disks** | Shows the disk drives |
   | **SmartPort** | Shows the hard drives |
   | **Debugger** | Shows the CPU debugger |

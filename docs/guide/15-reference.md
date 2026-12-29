@@ -39,7 +39,7 @@
 | Power | | |
 | Control-Reset | ⌃F12 | Warm reset |
 | Reboot | ⌃⌘R | Cold restart |
-| Apple II Plus, Apple IIe Enhanced, Apple IIc, Apple IIgs | | Switches machine (asks first) |
+| Apple II Plus, Apple IIe, Apple IIc, Apple IIe Enhanced, Apple IIgs | | Switches machine (asks first) |
 | CPU Speed › 1x, 2x, 4x, 8x | | Not on the IIgs |
 | Video Standard › NTSC, PAL | | II Plus, //e, //c |
 | IIgs Memory › 256K to 8M | | IIgs |

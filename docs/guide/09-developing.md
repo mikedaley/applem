@@ -370,7 +370,7 @@ commas. ApplEm reads a simple form of JSON:
 | `build` | The command that builds the program. It runs in the project's folder, in your login shell | Nothing is built: ⌘B just runs `output` |
 | `output` | The program file the build makes. **Required** | The project won't open |
 | `symbols` | ca65's `.dbg` file: your labels for the debugger and profiler, and the program's load address | No new symbols; the debugger keeps the last ones |
-| `machine` | `apple2plus`, `apple2e`, `apple2c` or `apple2gs` | Runs on whatever machine is running |
+| `machine` | `apple2plus`, `apple2e-original` (the unenhanced //e), `apple2e`, `apple2c` or `apple2gs` | Runs on whatever machine is running |
 | `start` | `memory`, `disk` or `auto` (see below) | `auto` |
 | `load` | The address the program loads at, as `"$0803"`, `"0x0803"` or `2051` | Taken from the file or the `.dbg` (see below) |
 | `entry` | The address to start at, in the same forms. Used when starting from memory | The load address |

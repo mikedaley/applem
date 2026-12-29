@@ -1,7 +1,7 @@
 # ApplEm
 
 A cycle-accurate Apple II emulator for macOS: the Apple IIe Enhanced, the
-Apple II Plus, the Apple IIc and the Apple IIgs, in a native app drawn with
+original Apple IIe, the Apple II Plus, the Apple IIc and the Apple IIgs, in a native app drawn with
 Dear ImGui over Metal.
 
 The emulation itself is [applem-core](https://github.com/mikedaley/applem-core),
@@ -27,7 +27,7 @@ first: it fetches the core and Dear ImGui.
 
 ## What it does
 
-- **Four machines**, each with its own slot layout, display settings and
+- **Five machines**, each with its own slot layout, display settings and
   save states.
 - **Windows of their own.** Any window docks into the main one or drags out
   into a Mac window, with a Mac title bar.

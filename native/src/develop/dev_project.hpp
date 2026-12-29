@@ -27,7 +27,7 @@ namespace a2e::native::dev {
 //     "build":   "make",                 shell command, run in the project's folder
 //     "output":  "build/game",           what the build makes
 //     "symbols": "build/game.dbg",       ca65's debug file, for the debugger
-//     "machine": "apple2e",              apple2plus, apple2e, apple2c, apple2gs
+//     "machine": "apple2e",              apple2plus, apple2e-original, apple2e, apple2c, apple2gs
 //     "start":   "auto",                 auto, memory or disk
 //     "load":    "$0803",                where a raw binary goes, if no .dbg says
 //     "entry":   "$0803",                where it starts, if not where it loads
